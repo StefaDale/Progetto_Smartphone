@@ -1,0 +1,73 @@
+Progetto Telefono:
+
+Version Pre-Alpha 1: Design estetico;
+
+Modifiche Applicate:
+
+Form1: Schermata di blocco e home con le applicazioni.
+	   
+Form1: Applicazioni:
+	   
+	   
+	   Chat;V
+	   Calcolatrice;V
+	   Impostazioni;V
+	   Orologio; (Timer per orologio dinamico)11
+	   Note;V
+	   Rubrica;V
+	   Calendario;V
+	   Mail;V
+	   
+	   /*
+	   App Store:
+	   Musica;V
+	   */
+	   
+	   Creazione di ToolTip.
+	   
+FormN: Ogni applicazione avrà il suo Form.
+	   Form2: Calcolatrice;
+	   Form3: Calendario;
+	   Form4: Chat;
+	   Form5: Rubrica --> Dictionary<string, string>;
+	   Form6: Musica;
+	   Form7: Impostazioni;
+	   External Browser: Mail;
+	   Form8: Note --> Dictionary<string, string>;
+	   Form9: Orologio;
+	   
+
+Version Pre-Alpha 2:
+
+Modifiche Applicate:
+
+Classi: App (Abstract); (AppStore).
+
+Version Pre-Alpha 3:
+
+Finite le modifiche e le implementazione del Form1;
+
+Implementate le Apps "Calcolatrice" e "Impostazioni".
+
+
+Version Pre-Alpha 4:
+
+
+Implementati i bottoni "Hide Button":
+Form2: V;
+Form3: V;
+Form4: V;
+Form5: V;
+Form6: V;
+Form7: V;
+Form8: V;
+Form9: V;
+
+Completata implementazione dell'app "Calendario";
+Completata implementazione dell'app "Note";
+
+Corretto un bug sulla funzione di ricarica del telefono.
+
+Completata implementazione dell'app "Rubrica";
+
+Completata implementazione dell'app "Orologio";
